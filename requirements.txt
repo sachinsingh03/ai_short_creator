@@ -1,0 +1,10 @@
+# Project dependencies
+ollama
+openai-whisper
+TTS
+diffusers
+transformers
+torch
+moviepy
+python-dotenv
+google-api-python-client
